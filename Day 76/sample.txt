@@ -1,0 +1,2 @@
+This is a sample file.
+It can be read by the program.
